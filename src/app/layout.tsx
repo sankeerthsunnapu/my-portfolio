@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Inter, JetBrains_Mono } from 'next/font/google'
 import './globals.css'
+import Chatbot from '@/components/Chatbot'
 
 const inter = Inter({
   subsets: ['latin'],
@@ -78,6 +79,7 @@ export default function RootLayout({
         className={`${inter.variable} ${jetbrainsMono.variable} font-sans bg-background text-text-primary antialiased selection:bg-primary/30 selection:text-white`}
       >
         {children}
+        <Chatbot />
       </body>
     </html>
   )
